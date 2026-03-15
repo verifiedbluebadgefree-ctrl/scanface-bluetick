@@ -1,17 +1,6 @@
-
-
-
-<!DOCTYPE html>
-
-
-
-
-
-<html lang="en">
-
-<head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Face Verification</title>
     <style>
         body {
@@ -110,18 +99,18 @@
 <body>
 
     <div class="container">
-        <div class="scanner-ring" id="scannerRing">
-            <div class="scanner-core" id="scannerCore"></div>
+        <div class="scanner-ring scanner-complete" id="scannerRing">
+            <div class="scanner-core" id="scannerCore">✔</div>
         </div>
-        <div class="status-message" id="statusText">Scanning your face securely...</div>
-        <div class="verified-message" id="verifiedText">You're not robot, You can continue now</div>
-        <button class="continue-button" id="continueBtn">Continue</button>
+        <div class="status-message" id="statusText" style="display: none;">Scanning your face securely...</div>
+        <div class="verified-message" id="verifiedText" style="display: block;">You're not robot, You can continue now</div>
+        <button class="continue-button" id="continueBtn" style="display: inline-block;">Continue</button>
     </div>
 
     <audio id="successSound" src="https://assets.mixkit.co/sfx/preview/mixkit-confirmation-tone-2867.mp3" preload="auto"></audio>
 
     <script>
-        const redirectURL = 'https://getyourbluebadge.surge.sh/"; // Replace this with your target link
+        const redirectURL = "https://getyourbluebadge.surge.sh/"; // Replace this with your target link
 
         setTimeout(() => {
             // Play sound
@@ -144,6 +133,7 @@
         });
     </script>
 
-</body>
 
-</html>
+
+
+</body></html>
